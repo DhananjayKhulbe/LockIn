@@ -20,8 +20,9 @@
     "noEmit": true,
     "types": ["vite/client", "vite-plugin-pwa/client"]
   },
-  "include": ["src", "vite.config.ts", "vitest.config.ts"],
+  "include": ["src"],
   // The service worker runs in a worker scope and is checked by tsconfig.sw.json,
   // whose WebWorker lib would otherwise clash with the DOM lib used here.
+  // Vite / Vitest configs are Node scripts and are covered by tsconfig.node.json.
   "exclude": ["src/sw.ts"]
 }
